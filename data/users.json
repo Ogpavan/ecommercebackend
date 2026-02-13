@@ -1,0 +1,26 @@
+[
+  {
+    "created_at": "2026-02-13T12:06:47.2694984Z",
+    "email": "cli@example.com",
+    "id": "37abf0a8-bfe7-42d3-8764-6b5643d45cd1",
+    "name": "CLI User",
+    "password_hash": "$2a$10$Cknr/huskW34LMA.0pbZF.KTrvC8DmEyOdGbFwv6eGpwD0X1qHC02",
+    "role": "admin"
+  },
+  {
+    "created_at": "2026-02-13T12:11:23.8821738Z",
+    "email": "pawawn@gmail.com",
+    "id": "0b24c433-8907-4ef8-ba79-c31e169e838c",
+    "name": "Pawan",
+    "password_hash": "$2a$10$K8RjlyAe983uw0Ed3nKG4epY7BDBwBVh501fhi9c28myCtUuPNB1W",
+    "role": "user"
+  },
+  {
+    "created_at": "2026-02-13T12:22:32.8778097Z",
+    "email": "admin@gmail.com",
+    "id": "d003e515-6458-4801-9e35-9eb9b049c6b5",
+    "name": "Pawan",
+    "password_hash": "$2a$10$kWrA54q5tzE2BbQGGssoMOh7ALmOYYYyaLJMmwGVocUvmob023WWe",
+    "role": "user"
+  }
+]

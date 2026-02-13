@@ -1,0 +1,16 @@
+[
+  {
+    "category_id": "2bb6951e-d03f-4223-952c-a9f1b307a097",
+    "created_at": "2026-02-13T12:21:24.3012054Z",
+    "description": "Ergonomic mouse",
+    "id": "58a721cb-23d7-4734-b1ec-42603ebc35a0",
+    "images": [
+      "https://img.example/mouse.jpg"
+    ],
+    "is_active": true,
+    "name": "Wireless Mouse",
+    "price": 49.99,
+    "slug": "wireless-mouse",
+    "stock": 25
+  }
+]

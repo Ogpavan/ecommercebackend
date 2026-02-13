@@ -1,0 +1,30 @@
+[
+  {
+    "created_at": "2026-02-13T12:21:00.6217108Z",
+    "id": "e862a4e0-8ccb-4192-bd4a-6b414750360e",
+    "name": "Electronics",
+    "parent_id": null,
+    "slug": "electronics"
+  },
+  {
+    "created_at": "2026-02-13T12:21:24.0358228Z",
+    "id": "2bb6951e-d03f-4223-952c-a9f1b307a097",
+    "name": "Electronics Accessories",
+    "parent_id": null,
+    "slug": "electronics-accessories"
+  },
+  {
+    "created_at": "2026-02-13T12:27:44.458936Z",
+    "id": "58450900-5544-46a6-bb18-752001425fea",
+    "name": "Electronics",
+    "parent_id": null,
+    "slug": "electronics-2"
+  },
+  {
+    "created_at": "2026-02-13T12:33:15.9201674Z",
+    "id": "eaaae774-ef1b-4a75-9cc8-0aae3ee7a49c",
+    "name": "Clothes",
+    "parent_id": null,
+    "slug": "clothes"
+  }
+]
